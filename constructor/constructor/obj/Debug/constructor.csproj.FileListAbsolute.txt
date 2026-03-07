@@ -1,7 +1,0 @@
-C:\Users\athar\OneDrive\Desktop\.net\dotNet\constructor\constructor\bin\Debug\constructor.exe.config
-C:\Users\athar\OneDrive\Desktop\.net\dotNet\constructor\constructor\bin\Debug\constructor.exe
-C:\Users\athar\OneDrive\Desktop\.net\dotNet\constructor\constructor\bin\Debug\constructor.pdb
-C:\Users\athar\OneDrive\Desktop\.net\dotNet\constructor\constructor\obj\Debug\constructor.csproj.AssemblyReference.cache
-C:\Users\athar\OneDrive\Desktop\.net\dotNet\constructor\constructor\obj\Debug\constructor.csproj.CoreCompileInputs.cache
-C:\Users\athar\OneDrive\Desktop\.net\dotNet\constructor\constructor\obj\Debug\constructor.exe
-C:\Users\athar\OneDrive\Desktop\.net\dotNet\constructor\constructor\obj\Debug\constructor.pdb

@@ -1,7 +1,0 @@
-C:\Users\athar\OneDrive\Desktop\.net\dotNet\program.cs\program.cs\bin\Debug\program.cs.exe.config
-C:\Users\athar\OneDrive\Desktop\.net\dotNet\program.cs\program.cs\bin\Debug\program.cs.exe
-C:\Users\athar\OneDrive\Desktop\.net\dotNet\program.cs\program.cs\bin\Debug\program.cs.pdb
-C:\Users\athar\OneDrive\Desktop\.net\dotNet\program.cs\program.cs\obj\Debug\program.cs.csproj.AssemblyReference.cache
-C:\Users\athar\OneDrive\Desktop\.net\dotNet\program.cs\program.cs\obj\Debug\program.cs.csproj.CoreCompileInputs.cache
-C:\Users\athar\OneDrive\Desktop\.net\dotNet\program.cs\program.cs\obj\Debug\program.cs.exe
-C:\Users\athar\OneDrive\Desktop\.net\dotNet\program.cs\program.cs\obj\Debug\program.cs.pdb

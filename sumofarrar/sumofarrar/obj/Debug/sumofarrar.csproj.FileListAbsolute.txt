@@ -1,7 +1,0 @@
-C:\Users\athar\OneDrive\Desktop\.net\dotNet\sumofarrar\sumofarrar\bin\Debug\sumofarrar.exe.config
-C:\Users\athar\OneDrive\Desktop\.net\dotNet\sumofarrar\sumofarrar\bin\Debug\sumofarrar.exe
-C:\Users\athar\OneDrive\Desktop\.net\dotNet\sumofarrar\sumofarrar\bin\Debug\sumofarrar.pdb
-C:\Users\athar\OneDrive\Desktop\.net\dotNet\sumofarrar\sumofarrar\obj\Debug\sumofarrar.csproj.AssemblyReference.cache
-C:\Users\athar\OneDrive\Desktop\.net\dotNet\sumofarrar\sumofarrar\obj\Debug\sumofarrar.csproj.CoreCompileInputs.cache
-C:\Users\athar\OneDrive\Desktop\.net\dotNet\sumofarrar\sumofarrar\obj\Debug\sumofarrar.exe
-C:\Users\athar\OneDrive\Desktop\.net\dotNet\sumofarrar\sumofarrar\obj\Debug\sumofarrar.pdb

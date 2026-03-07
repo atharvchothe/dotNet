@@ -1,7 +1,0 @@
-C:\Users\athar\OneDrive\Desktop\.net\dotNet\ConsoleApp1\ConsoleApp1\bin\Debug\ConsoleApp1.exe.config
-C:\Users\athar\OneDrive\Desktop\.net\dotNet\ConsoleApp1\ConsoleApp1\bin\Debug\ConsoleApp1.exe
-C:\Users\athar\OneDrive\Desktop\.net\dotNet\ConsoleApp1\ConsoleApp1\bin\Debug\ConsoleApp1.pdb
-C:\Users\athar\OneDrive\Desktop\.net\dotNet\ConsoleApp1\ConsoleApp1\obj\Debug\ConsoleApp1.csproj.AssemblyReference.cache
-C:\Users\athar\OneDrive\Desktop\.net\dotNet\ConsoleApp1\ConsoleApp1\obj\Debug\ConsoleApp1.csproj.CoreCompileInputs.cache
-C:\Users\athar\OneDrive\Desktop\.net\dotNet\ConsoleApp1\ConsoleApp1\obj\Debug\ConsoleApp1.exe
-C:\Users\athar\OneDrive\Desktop\.net\dotNet\ConsoleApp1\ConsoleApp1\obj\Debug\ConsoleApp1.pdb

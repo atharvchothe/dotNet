@@ -1,7 +1,0 @@
-C:\Users\athar\OneDrive\Desktop\.net\dotNet\arithmetic\arithmetic\bin\Debug\arithmetic.exe.config
-C:\Users\athar\OneDrive\Desktop\.net\dotNet\arithmetic\arithmetic\bin\Debug\arithmetic.exe
-C:\Users\athar\OneDrive\Desktop\.net\dotNet\arithmetic\arithmetic\bin\Debug\arithmetic.pdb
-C:\Users\athar\OneDrive\Desktop\.net\dotNet\arithmetic\arithmetic\obj\Debug\arithmetic.csproj.AssemblyReference.cache
-C:\Users\athar\OneDrive\Desktop\.net\dotNet\arithmetic\arithmetic\obj\Debug\arithmetic.csproj.CoreCompileInputs.cache
-C:\Users\athar\OneDrive\Desktop\.net\dotNet\arithmetic\arithmetic\obj\Debug\arithmetic.exe
-C:\Users\athar\OneDrive\Desktop\.net\dotNet\arithmetic\arithmetic\obj\Debug\arithmetic.pdb

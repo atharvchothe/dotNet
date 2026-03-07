@@ -1,0 +1,7 @@
+C:\Users\athar\OneDrive\Desktop\.net\dotNet\mutiobj\mutiobj\bin\Debug\mutiobj.exe.config
+C:\Users\athar\OneDrive\Desktop\.net\dotNet\mutiobj\mutiobj\bin\Debug\mutiobj.exe
+C:\Users\athar\OneDrive\Desktop\.net\dotNet\mutiobj\mutiobj\bin\Debug\mutiobj.pdb
+C:\Users\athar\OneDrive\Desktop\.net\dotNet\mutiobj\mutiobj\obj\Debug\mutiobj.csproj.AssemblyReference.cache
+C:\Users\athar\OneDrive\Desktop\.net\dotNet\mutiobj\mutiobj\obj\Debug\mutiobj.csproj.CoreCompileInputs.cache
+C:\Users\athar\OneDrive\Desktop\.net\dotNet\mutiobj\mutiobj\obj\Debug\mutiobj.exe
+C:\Users\athar\OneDrive\Desktop\.net\dotNet\mutiobj\mutiobj\obj\Debug\mutiobj.pdb

@@ -1,0 +1,9 @@
+solid principle  - object ori langage desige
+it is used to maintain our code/clean .they helps to used to write reuseable code
+S - single responsibility 
+o - open or close principle 
+L - liskvo substitution principal
+I- interface segrigation principal.
+D-dependency inversion principal
+
+

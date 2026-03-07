@@ -1,0 +1,14 @@
+event handling in c# notification mechanism 
+button rase the event
+
+event allows object communicate each with each other by sending signals when something interested occurs 
+it cannot call outside the class
+
+
+restricted access 
+more safety
+notifications mechanism
+
+event demoevent event ---------> worng 
+
+event demo delegate myevent --------------no need to add ()

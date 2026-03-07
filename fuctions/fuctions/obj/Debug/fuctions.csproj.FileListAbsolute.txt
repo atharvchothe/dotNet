@@ -1,0 +1,7 @@
+C:\Users\athar\OneDrive\Desktop\.net\dotNet\fuctions\fuctions\bin\Debug\fuctions.exe.config
+C:\Users\athar\OneDrive\Desktop\.net\dotNet\fuctions\fuctions\bin\Debug\fuctions.exe
+C:\Users\athar\OneDrive\Desktop\.net\dotNet\fuctions\fuctions\bin\Debug\fuctions.pdb
+C:\Users\athar\OneDrive\Desktop\.net\dotNet\fuctions\fuctions\obj\Debug\fuctions.csproj.AssemblyReference.cache
+C:\Users\athar\OneDrive\Desktop\.net\dotNet\fuctions\fuctions\obj\Debug\fuctions.csproj.CoreCompileInputs.cache
+C:\Users\athar\OneDrive\Desktop\.net\dotNet\fuctions\fuctions\obj\Debug\fuctions.exe
+C:\Users\athar\OneDrive\Desktop\.net\dotNet\fuctions\fuctions\obj\Debug\fuctions.pdb

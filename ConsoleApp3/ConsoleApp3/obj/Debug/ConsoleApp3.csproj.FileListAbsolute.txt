@@ -1,0 +1,2 @@
+C:\Users\athar\OneDrive\Desktop\.net\dotNet\ConsoleApp3\ConsoleApp3\obj\Debug\ConsoleApp3.csproj.AssemblyReference.cache
+C:\Users\athar\OneDrive\Desktop\.net\dotNet\ConsoleApp3\ConsoleApp3\obj\Debug\ConsoleApp3.csproj.CoreCompileInputs.cache

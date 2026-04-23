@@ -1,0 +1,7 @@
+C:\Users\athar\OneDrive\Desktop\.net\dotNet\Experiment5\Experiment5\bin\Debug\Experiment5.exe.config
+C:\Users\athar\OneDrive\Desktop\.net\dotNet\Experiment5\Experiment5\bin\Debug\Experiment5.exe
+C:\Users\athar\OneDrive\Desktop\.net\dotNet\Experiment5\Experiment5\bin\Debug\Experiment5.pdb
+C:\Users\athar\OneDrive\Desktop\.net\dotNet\Experiment5\Experiment5\obj\Debug\Experiment5.csproj.AssemblyReference.cache
+C:\Users\athar\OneDrive\Desktop\.net\dotNet\Experiment5\Experiment5\obj\Debug\Experiment5.csproj.CoreCompileInputs.cache
+C:\Users\athar\OneDrive\Desktop\.net\dotNet\Experiment5\Experiment5\obj\Debug\Experiment5.exe
+C:\Users\athar\OneDrive\Desktop\.net\dotNet\Experiment5\Experiment5\obj\Debug\Experiment5.pdb

@@ -1,0 +1,13 @@
+﻿// See https://aka.ms/new-console-template for more information
+Console.WriteLine("Hello, World!");
+int a = 10;
+Console.WriteLine(a);
+
+
+
+
+
+if(a>10)
+    Console.WriteLine("True ");
+else 
+    Console.WriteLine("False");
